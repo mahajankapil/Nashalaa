@@ -1,0 +1,7 @@
+{
+  "name": "NASHALA Couture",
+  "description": "Luxury Indian Couture Tailoring & Shopping App",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
